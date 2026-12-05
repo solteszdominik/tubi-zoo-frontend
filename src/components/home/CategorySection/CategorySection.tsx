@@ -49,12 +49,12 @@ export default function CategorySection() {
                 : "MINDEN KEDVENCEDNEK"}
             </span>
 
-            <h2>Vásárolj kategóriák szerint</h2>
+            <h2>Böngéssz kategóriák szerint</h2>
 
             <p>
               {shopMode === "fishing"
                 ? "Találd meg a következő horgászatodhoz szükséges felszereléseket."
-                : "Válaszd ki kedvenced számára a megfelelő termékeket."}
+                : "Találd meg a kedvenced számára a megfelelő termékeket."}
             </p>
           </div>
 
