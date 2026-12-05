@@ -13,4 +13,5 @@ export type Product = {
   description: string;
   isAvailable: boolean;
   isFeatured: boolean;
+  isNew?: boolean;
 };
